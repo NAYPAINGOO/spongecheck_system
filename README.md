@@ -8,7 +8,7 @@
 **Institution:** Albukhary International University (AIU), Malaysia  
 **Project status:** Functional hackathon prototype; not a production field-management system  
 **Live application:** [spongecheck-system-iwpa.vercel.app](https://spongecheck-system-iwpa.vercel.app/)  
-**Source repository:** [github.com/chitko84/spongecheck_system](https://github.com/chitko84/spongecheck_system)  
+**Source repository:** [github.com/chitko84/spongecheck_system](https://github.com/NAYPAINGOO/spongecheck_system)  
 **Telegram interface:** [@SpongeCheckAI2026Bot](https://t.me/SpongeCheckAI2026Bot) (approved demonstration users only)
 
 > **Demonstration scope:** The public Vercel link hosts the web application. The Telegram reporting interface depends on a separately configured, running Node.js webhook service and authorized credentials. Its availability and stored cases should not be inferred from the frontend link alone. Browser maintenance approvals are simulated and are not real-world work authorizations.
